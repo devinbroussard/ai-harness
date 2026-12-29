@@ -1,0 +1,11 @@
+[Unit]
+Description=Reminders
+
+[Service]
+WorkingDirectory=%h/dev/ai-harness/reminder-app
+ExecStart=/usr/bin/node server/main.ts
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
